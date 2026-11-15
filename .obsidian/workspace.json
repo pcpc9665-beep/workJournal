@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Programming Languages/Docker.md",
+                "file": "Programming Languages/JavaScript.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Docker"
+              "title": "JavaScript"
             }
           }
         ]
@@ -198,8 +198,9 @@
   },
   "active": "2cce649eac52ca9a",
   "lastOpenFiles": [
-    "New Concept for understand Speaking Languages/Kubernetes cheat sheet.md",
+    "New Concepts/Different Environments.md",
     "Programming Languages/Docker.md",
+    "New Concept for understand Speaking Languages/Kubernetes cheat sheet.md",
     "Next js 16 update.md",
     "New Concepts/Temporal Dead Zone (TDZ)..md",
     "Programming Languages/JavaScript.md",
@@ -225,7 +226,6 @@
     "Backend Mastry.md",
     "CS/CS Concepts.md",
     "New Concepts/What is System Design.md",
-    "New Concepts/CI-CD pipeline.md",
     "Untitled.base",
     "StockPilot/Improve Methods",
     "StockPilot/Files Usages and Definitions",

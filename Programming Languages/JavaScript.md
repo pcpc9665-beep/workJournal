@@ -10,6 +10,9 @@
 
 [[Js Closure]]
 [[Variables and Scope of JS]]
+[[Different Environments]]
+
+
 
 
 concepts 
