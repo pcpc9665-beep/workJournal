@@ -25,3 +25,6 @@
 
 [[Backend Mastry]]
 
+# About Big O notation
+
+[[Big O notation]]
