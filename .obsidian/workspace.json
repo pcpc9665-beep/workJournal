@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "New Concepts/Untitled.md",
+                "file": "New Concepts/Big O notation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Untitled"
+              "title": "Big O notation"
             }
           }
         ]
@@ -199,7 +199,7 @@
   "active": "2cce649eac52ca9a",
   "lastOpenFiles": [
     "Programming Languages/JavaScript.md",
-    "New Concepts/Untitled.md",
+    "New Concepts/Big O notation.md",
     "New Concepts/Different Environments.md",
     "Programming Languages/Docker.md",
     "New Concept for understand Speaking Languages/Kubernetes cheat sheet.md",
