@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Programming Languages/JavaScript.md",
+                "file": "New Concepts/Untitled.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "JavaScript"
+              "title": "Untitled"
             }
           }
         ]
@@ -198,12 +198,13 @@
   },
   "active": "2cce649eac52ca9a",
   "lastOpenFiles": [
+    "Programming Languages/JavaScript.md",
+    "New Concepts/Untitled.md",
     "New Concepts/Different Environments.md",
     "Programming Languages/Docker.md",
     "New Concept for understand Speaking Languages/Kubernetes cheat sheet.md",
     "Next js 16 update.md",
     "New Concepts/Temporal Dead Zone (TDZ)..md",
-    "Programming Languages/JavaScript.md",
     "Difference between named and default exports.md",
     "Programming Languages/React.md",
     "Extra topics/React query usage.md",
@@ -225,7 +226,6 @@
     "OpenApiSpec.md",
     "Backend Mastry.md",
     "CS/CS Concepts.md",
-    "New Concepts/What is System Design.md",
     "Untitled.base",
     "StockPilot/Improve Methods",
     "StockPilot/Files Usages and Definitions",
